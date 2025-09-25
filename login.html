@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">StoreShop</a>
+        <div class="nav-links hidden">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <a href="#" class="cart-icon hidden">
+            <i class="fas fa-shopping-cart"></i>
+            Cart
+        </a>
+    </nav>
+
+    <div id="success-message" class="success-message hidden">
+        Item successfully added to cart!
+    </div>
+
+    <div id="product-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-details">
+            </div>
+            <button id="add-to-cart-btn" class="add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div id="cart-display" class="cart-display hidden">
+        <h2>Shopping Cart</h2>
+        <div id="cart-items">
+        </div>
+        <p class="cart-total">Total: $<span id="cart-total-price">0.00</span></p>
+        <button id="close-cart-btn" class="close-cart-btn">Close Cart</button>
+    </div>
+
+    <main class="login-container">
+        <div class="form-box" id="login-box">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="email" id="login-email" placeholder="Email" required>
+                <input type="password" id="login-password" placeholder="Password" required>
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+        </div>
+
+        <div class="form-box hidden" id="signup-box">
+            <h2>Sign Up</h2>
+            <form id="signup-form">
+                <input type="text" id="signup-name" placeholder="Name" required>
+                <input type="email" id="signup-email" placeholder="Email" required>
+                <input type="password" id="signup-password" placeholder="Password" required>
+                <button type="submit" class="btn-primary">Sign Up</button>
+            </form>
+            <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+        </div>
+
+        <p id="message" class="message"></p>
+    </main>
+
+    <div class="container hidden">
+        <section class="hero-about">
+            <h2>Welcome to StoreShop!</h2>
+            <p>Your one-stop shop for everything you need.</p>
+        </section>
+        <section class="why-choose-us">
+            <h2>Why Choose Us?</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Fast Shipping</h3>
+                    <p>Get your products delivered in record time.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>Affordable Prices</h3>
+                    <p>Quality products that don't break the bank.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Our team is here to help you anytime.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="hidden">
+        <p>&copy; 2025 StoreShop. All rights reserved.</p>
+    </footer>
+
+    <script src="login-script.js"></script>
+</body>
+</html>

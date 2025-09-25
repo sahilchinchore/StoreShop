@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About StoreShop</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" class="logo">StoreShop</a>
+      <div class="nav-links">
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="login.html">Login</a>  </div>
+      <a href="#" class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        Cart
+      </a>
+    </nav>
+
+    <div id="success-message" class="success-message">
+      Item successfully added to cart!
+    </div>
+
+    <div id="product-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="modal-details">
+        </div>
+        <button id="add-to-cart-btn" class="add-to-cart-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div id="cart-display" class="cart-display">
+      <h2>Shopping Cart</h2>
+      <div id="cart-items">
+      </div>
+      <p class="cart-total">Total: $<span id="cart-total-price">0.00</span></p>
+      <button id="place-order-btn" class="place-order-btn">Place Order</button>
+      <button id="close-cart-btn" class="close-cart-btn">Close Cart</button>
+    </div>
+
+    <main>
+      <section class="hero-about">
+        <div class="container">
+          <h2>About Our Company</h2>
+          <p>
+            We are more than just a store; we are a community built on a passion for quality, innovation, and customer satisfaction.
+          </p>
+        </div>
+      </section>
+
+      <section class="info-section container">
+        <h1>Our Story</h1>
+        <p>
+            Welcome to StoreShop! We started this company with a simple goal: to provide high-quality products that you'll love, delivered with a shopping experience that's both easy and enjoyable. We believe that great style and functionality shouldn't break the bank, and we work tirelessly to bring you a curated selection of items that meet our high standards.
+        </p>
+        <div class="info-grid">
+            <div class="info-card">
+                <i class="fas fa-handshake"></i>
+                <h3>Our Mission</h3>
+                <p>
+                    To connect people with products that enhance their lives, supported by exceptional service and a commitment to quality.
+                </p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-heart"></i>
+                <h3>Our Values</h3>
+                <p>
+                    We are dedicated to transparency, customer satisfaction, and building a community around our brand.
+                </p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Fast & Reliable</h3>
+                <p>
+                    We know you want your items quickly. That's why we've partnered with the best shipping providers to ensure your order arrives safely and on time.
+                </p>
+            </div>
+        </div>
+      </section>
+
+      <section class="testimonial-section">
+        <div class="container">
+          <h2>What Our Customers Say</h2>
+          <div class="testimonial-grid">
+            <div class="testimonial-card">
+              <p>"The products from StoreShop are amazing! Great quality and a super fast delivery. I will definitely be a returning customer."</p>
+              <h4>- Jane D.</h4>
+            </div>
+            <div class="testimonial-card">
+              <p>"I love the mission of this store. They truly care about their customers and it shows in every detail of the experience."</p>
+              <h4>- John S.</h4>
+            </div>
+            <div class="testimonial-card">
+              <p>"Found exactly what I was looking for. The website is easy to navigate, and checkout was a breeze. Highly recommend!"</p>
+              <h4>- Sarah L.</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+    </main>
+
+    <footer>
+      <p>&copy; 2025 StoreShop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
